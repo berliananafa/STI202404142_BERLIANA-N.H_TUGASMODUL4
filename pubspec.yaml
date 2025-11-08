@@ -1,0 +1,45 @@
+name: data_playground
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+  # Local Storage
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  sqflite: ^2.3.3
+  path: ^1.9.0
+
+  # Networking & JSON
+  dio: ^5.3.3
+  retrofit: ^4.1.0
+  json_annotation: ^4.9.0
+
+  # Local Database (ORM)
+  floor: ^1.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting & Code Style
+  flutter_lints: ^5.0.0
+
+  # Code Generation Tools
+  build_runner: ^2.4.8
+  retrofit_generator: ^8.1.0
+  json_serializable: ^6.8.0
+  floor_generator: ^1.5.0
+
+flutter:
+  uses-material-design: true
